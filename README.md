@@ -3,7 +3,7 @@
 <h1>LeetCode Solutions</h1>
 <p><em>Automatically synced with every accepted submission</em></p>
 
-![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-112%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-50%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-57%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-5%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
+![Total Solved](https://img.shields.io/badge/TOTAL%20SOLVED-113%2F3616-6c5ce7?style=for-the-badge&labelColor=1a1a2e) ![Easy](https://img.shields.io/badge/EASY-50%2F895-00b8a3?style=for-the-badge&labelColor=1a1a2e) ![Medium](https://img.shields.io/badge/MEDIUM-57%2F1878-ffa116?style=for-the-badge&labelColor=1a1a2e) ![Hard](https://img.shields.io/badge/HARD-6%2F843-ef4743?style=for-the-badge&labelColor=1a1a2e)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".leetsync/stats-dark.svg">
@@ -31,6 +31,7 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 41 | [First Missing Positive](problems/0041-First-Missing-Positive) | 🟥 Hard | `C++` | 2026-12-26 |
 | 226 | [Invert Binary Tree](problems/0226-Invert-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
 | 104 | [Maximum Depth of Binary Tree](problems/0104-Maximum-Depth-of-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `C++` | 2026-12-23 |
@@ -40,7 +41,6 @@
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `C++` | 2026-12-02 |
 | 9 | [Palindrome Number](problems/0009-Palindrome-Number) | 🟩 Easy | `C++` | 2026-12-02 |
 | 144 | [Binary Tree Preorder Traversal](problems/0144-Binary-Tree-Preorder-Traversal) | 🟩 Easy | `C++` | 2026-11-30 |
-| 31 | [Next Permutation](problems/0031-Next-Permutation) | 🟧 Medium | `C++` | 2026-11-26 |
 
 <details>
 <summary><strong>🟩 Easy</strong> — 50 solved</summary>
@@ -166,13 +166,14 @@
 </details>
 
 <details>
-<summary><strong>🟥 Hard</strong> — 5 solved</summary>
+<summary><strong>🟥 Hard</strong> — 6 solved</summary>
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
 | 23 | [Merge k Sorted Lists](problems/0023-Merge-k-Sorted-Lists) | 🟥 Hard | `C++` | 2026-10-03 |
 | 25 | [Reverse Nodes in k-Group](problems/0025-Reverse-Nodes-in-k-Group) | 🟥 Hard | `C++` | 2026-10-02 |
 | 32 | [Longest Valid Parentheses](problems/0032-Longest-Valid-Parentheses) | 🟥 Hard | `C++` | 2026-10-06 |
+| 41 | [First Missing Positive](problems/0041-First-Missing-Positive) | 🟥 Hard | `C++` | 2026-12-26 |
 | 84 | [Largest Rectangle in Histogram](problems/0084-Largest-Rectangle-in-Histogram) | 🟥 Hard | `C++` | 2026-11-21 |
 | 1944 | [Number of Visible People in a Queue](problems/1944-Number-of-Visible-People-in-a-Queue) | 🟥 Hard | `C++` | 2026-11-14 |
 
