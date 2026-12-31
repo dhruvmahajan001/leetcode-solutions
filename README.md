@@ -31,9 +31,9 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 70 | [Climbing Stairs](problems/0070-Climbing-Stairs) | 🟩 Easy | `C++` | 2026-12-31 |
 | 416 | [Partition Equal Subset Sum](problems/0416-Partition-Equal-Subset-Sum) | 🟧 Medium | `C++` | 2026-12-29 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `C++` | 2026-12-29 |
-| 70 | [Climbing Stairs](problems/0070-Climbing-Stairs) | 🟩 Easy | `C++` | 2026-12-28 |
 | 41 | [First Missing Positive](problems/0041-First-Missing-Positive) | 🟥 Hard | `C++` | 2026-12-26 |
 | 226 | [Invert Binary Tree](problems/0226-Invert-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
 | 104 | [Maximum Depth of Binary Tree](problems/0104-Maximum-Depth-of-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
@@ -54,7 +54,7 @@
 | 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `C++` | 2026-12-19 |
 | 28 | [Find the Index of the First Occurrence in a String](problems/0028-Find-the-Index-of-the-First-Occurrence-in-a-String) | 🟩 Easy | `C++` | 2026-10-11 |
 | 69 | [Sqrt(x)](problems/0069-Sqrtx) | 🟩 Easy | `C++` | 2026-10-03 |
-| 70 | [Climbing Stairs](problems/0070-Climbing-Stairs) | 🟩 Easy | `C++` | 2026-12-28 |
+| 70 | [Climbing Stairs](problems/0070-Climbing-Stairs) | 🟩 Easy | `C++` | 2026-12-31 |
 | 83 | [Remove Duplicates from Sorted List](problems/0083-Remove-Duplicates-from-Sorted-List) | 🟩 Easy | `C++` | 2026-10-05 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `C++` | 2026-12-29 |
 | 104 | [Maximum Depth of Binary Tree](problems/0104-Maximum-Depth-of-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
