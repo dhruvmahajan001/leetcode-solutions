@@ -31,13 +31,13 @@
 
 | # | Problem | Difficulty | Language | Date |
 |:---:|:--------|:----------:|:--------:|:----:|
+| 48 | [Rotate Image](problems/0048-Rotate-Image) | 🟧 Medium | `C++` | 2027-01-02 |
 | 70 | [Climbing Stairs](problems/0070-Climbing-Stairs) | 🟩 Easy | `C++` | 2026-12-31 |
 | 416 | [Partition Equal Subset Sum](problems/0416-Partition-Equal-Subset-Sum) | 🟧 Medium | `C++` | 2026-12-29 |
 | 94 | [Binary Tree Inorder Traversal](problems/0094-Binary-Tree-Inorder-Traversal) | 🟩 Easy | `C++` | 2026-12-29 |
 | 41 | [First Missing Positive](problems/0041-First-Missing-Positive) | 🟥 Hard | `C++` | 2026-12-26 |
 | 226 | [Invert Binary Tree](problems/0226-Invert-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
 | 104 | [Maximum Depth of Binary Tree](problems/0104-Maximum-Depth-of-Binary-Tree) | 🟩 Easy | `C++` | 2026-12-23 |
-| 48 | [Rotate Image](problems/0048-Rotate-Image) | 🟧 Medium | `C++` | 2026-12-21 |
 | 27 | [Remove Element](problems/0027-Remove-Element) | 🟩 Easy | `C++` | 2026-12-19 |
 | 2243 | [Calculate Digit Sum of a String](problems/2243-Calculate-Digit-Sum-of-a-String) | 🟩 Easy | `C++` | 2026-12-09 |
 | 11 | [Container With Most Water](problems/0011-Container-With-Most-Water) | 🟧 Medium | `C++` | 2026-12-02 |
@@ -118,7 +118,7 @@
 | 31 | [Next Permutation](problems/0031-Next-Permutation) | 🟧 Medium | `C++` | 2026-11-26 |
 | 33 | [Search in Rotated Sorted Array](problems/0033-Search-in-Rotated-Sorted-Array) | 🟧 Medium | `C++` | 2026-10-04 |
 | 46 | [Permutations](problems/0046-Permutations) | 🟧 Medium | `C++` | 2026-10-04 |
-| 48 | [Rotate Image](problems/0048-Rotate-Image) | 🟧 Medium | `C++` | 2026-12-21 |
+| 48 | [Rotate Image](problems/0048-Rotate-Image) | 🟧 Medium | `C++` | 2027-01-02 |
 | 53 | [Maximum Subarray](problems/0053-Maximum-Subarray) | 🟧 Medium | `C++` | 2026-11-06 |
 | 61 | [Rotate List](problems/0061-Rotate-List) | 🟧 Medium | `C++` | 2026-10-02 |
 | 71 | [Simplify Path](problems/0071-Simplify-Path) | 🟧 Medium | `C++` | 2026-10-08 |
