@@ -2,7 +2,7 @@
 
 # 48. Rotate Image
 
-![Difficulty](https://img.shields.io/badge/DIFFICULTY-Medium-ffa116?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-4-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2026--12--21-605d5d?style=for-the-badge&labelColor=1a1a2e)
+![Difficulty](https://img.shields.io/badge/DIFFICULTY-Medium-ffa116?style=for-the-badge&labelColor=1a1a2e)  ![Language](https://img.shields.io/badge/LANGUAGE-C%2B%2B-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Solutions](https://img.shields.io/badge/SOLUTIONS-5-6c5ce7?style=for-the-badge&labelColor=1a1a2e)  ![Date](https://img.shields.io/badge/DATE-2027--01--02-605d5d?style=for-the-badge&labelColor=1a1a2e)
 
 [![View on LeetCode](https://img.shields.io/badge/View%20on-LeetCode-ffa116?style=flat-square&logo=leetcode&logoColor=ffa116)](https://leetcode.com/problems/rotate-image/)
 
@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="panel-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="panel-light.svg">
-  <img alt="Topics: Array, Math, Matrix — best runtime 0 ms (Beats 100%), best memory 10 MB (Beats 71%)" src="panel-dark.svg">
+  <img alt="Topics: Array, Math, Matrix — best runtime 0 ms (Beats 100%), best memory 10.1 MB (Beats 71%)" src="panel-dark.svg">
 </picture>
 
 </div>
@@ -24,9 +24,9 @@
 
 | | |
 |:--|:--|
-| **Attempts** | 5 before accepted |
-| **Time to solve** | 245 h 47 min |
-| **Verdicts** | ✅ Accepted → ✅ Accepted → ✅ Accepted → ✅ Accepted → ✅ Accepted |
+| **Attempts** | 6 before accepted |
+| **Time to solve** | 533 h 11 min |
+| **Verdicts** | ✅ Accepted → ✅ Accepted → ✅ Accepted → ✅ Accepted → ✅ Accepted → ✅ Accepted |
 
 ---
 
@@ -36,14 +36,15 @@ _No notes yet._
 
 ---
 
-### SOLUTIONS (4)
+### SOLUTIONS (5)
 
 | # | File | Language | Date |
 |:-:|------|:--------:|:----:|
-| 1 | [sol1.cpp](./sol1.cpp) | `C++` | 2026-12-21 |
-| 2 | [sol2.cpp](./sol2.cpp) | `C++` | 2026-12-21 |
-| 3 | [sol3.cpp](./sol3.cpp) | `C++` | 2026-12-21 |
-| 4 | [sol4.cpp](./sol4.cpp) | `C++` | 2026-12-21 ← **latest** |
+| 1 | [sol1.cpp](./sol1.cpp) | `C++` | 2027-01-02 |
+| 2 | [sol2.cpp](./sol2.cpp) | `C++` | 2027-01-02 |
+| 3 | [sol3.cpp](./sol3.cpp) | `C++` | 2027-01-02 |
+| 4 | [sol4.cpp](./sol4.cpp) | `C++` | 2027-01-02 |
+| 5 | [sol5.cpp](./sol5.cpp) | `C++` | 2027-01-02 ← **latest** |
 
 ---
 
